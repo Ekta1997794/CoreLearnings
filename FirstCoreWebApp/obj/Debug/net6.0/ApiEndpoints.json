@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "FirstCoreWebApp.Controllers.AuthController",
+    "Method": "Registered",
+    "RelativePath": "api/Auth/registered",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reg",
+        "Type": "FirstCoreWebApp.Register",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
